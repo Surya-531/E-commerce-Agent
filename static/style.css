@@ -1,0 +1,79 @@
+.card { border-radius: 1rem; }
+.card-header { border-top-left-radius: 1rem; border-top-right-radius: 1rem; }
+.btn { border-radius: 0.8rem; }
+
+.list-group-item:hover { background: black; }
+
+.form-check-input { cursor: pointer; }
+.form-check-label { cursor: pointer; }
+
+.markdown-body h2, .markdown-body h3, .markdown-body h4 {
+  margin-top: 1rem;
+  margin-bottom: 0.75rem;
+  font-weight: 600;
+}
+
+.markdown-body table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+}
+
+.markdown-body table th,
+.markdown-body table td {
+  border: 1px solid #dee2e6;
+  padding: 8px 12px;
+  text-align: left;
+}
+
+.markdown-body table th {
+  background: #f8f9fa;
+  font-weight: bold;
+}
+
+.markdown-body p {
+  margin-bottom: 0.75rem;
+}
+
+.markdown-body strong {
+  color: #0d6efd;
+}
+.markdown-body h2 {
+  font-size: 1.5rem;
+  margin-top: 1rem;
+  margin-bottom: 0.75rem;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 5px;
+}
+
+.markdown-body h3 {
+  font-size: 1.2rem;
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.markdown-body table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1rem 0;
+}
+
+.markdown-body th, .markdown-body td {
+  border: 1px solid #dee2e6;
+  padding: 8px 12px;
+  text-align: left;
+}
+
+.markdown-body th {
+  background-color: #f8f9fa;
+  font-weight: 600;
+}
+
+.markdown-body strong {
+  color: #0d6efd;
+}
+
+.markdown-body p {
+  margin-bottom: 0.75rem;
+  line-height: 1.5;
+}
